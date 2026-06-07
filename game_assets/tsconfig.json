@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+
+    "isolatedModules": true,
+    "noEmit": true,
+
+    "strict": true,
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src/client/**/*.ts", "src/client/**/*.d.ts", "src/common/**/*.js", "src/**/*.vue"],
+  "references": [{ "path": "./tsconfig.node.json" }]
+}

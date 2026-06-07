@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/gitcg-companion-app/static/css/main.46a9207f.css",
+    "main.js": "/gitcg-companion-app/static/js/main.a946d7ba.js",
+    "static/js/453.e098159e.chunk.js": "/gitcg-companion-app/static/js/453.e098159e.chunk.js",
+    "index.html": "/gitcg-companion-app/index.html",
+    "main.46a9207f.css.map": "/gitcg-companion-app/static/css/main.46a9207f.css.map",
+    "main.a946d7ba.js.map": "/gitcg-companion-app/static/js/main.a946d7ba.js.map",
+    "453.e098159e.chunk.js.map": "/gitcg-companion-app/static/js/453.e098159e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.46a9207f.css",
+    "static/js/main.a946d7ba.js"
+  ]
+}
